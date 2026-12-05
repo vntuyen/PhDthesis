@@ -1,0 +1,122 @@
+[
+  {
+    "method": "GaussianCopula",
+    "cohort": "GEO",
+    "family": "Statistical",
+    "source": "pip",
+    "status": "ok",
+    "is_official": true,
+    "n": 736,
+    "seconds": 12.9
+  },
+  {
+    "method": "GaussianCopula",
+    "cohort": "GSE19783",
+    "family": "Statistical",
+    "source": "pip",
+    "status": "ok",
+    "is_official": true,
+    "n": 99,
+    "seconds": 9.5
+  },
+  {
+    "method": "GaussianCopula",
+    "cohort": "GSE6532",
+    "family": "Statistical",
+    "source": "pip",
+    "status": "ok",
+    "is_official": true,
+    "n": 401,
+    "seconds": 12.2
+  },
+  {
+    "method": "GaussianCopula",
+    "cohort": "HEL",
+    "family": "Statistical",
+    "source": "pip",
+    "status": "ok",
+    "is_official": true,
+    "n": 115,
+    "seconds": 10.1
+  },
+  {
+    "method": "GaussianCopula",
+    "cohort": "MAINZ",
+    "family": "Statistical",
+    "source": "pip",
+    "status": "ok",
+    "is_official": true,
+    "n": 200,
+    "seconds": 10.8
+  },
+  {
+    "method": "GaussianCopula",
+    "cohort": "METABRIC",
+    "family": "Statistical",
+    "source": "pip",
+    "status": "ok",
+    "is_official": true,
+    "n": 1977,
+    "seconds": 19.7
+  },
+  {
+    "method": "GaussianCopula",
+    "cohort": "NKI",
+    "family": "Statistical",
+    "source": "pip",
+    "status": "ok",
+    "is_official": true,
+    "n": 319,
+    "seconds": 11.0
+  },
+  {
+    "method": "GaussianCopula",
+    "cohort": "TCGA500",
+    "family": "Statistical",
+    "source": "pip",
+    "status": "ok",
+    "is_official": true,
+    "n": 499,
+    "seconds": 13.5
+  },
+  {
+    "method": "GaussianCopula",
+    "cohort": "TRANSBIG",
+    "family": "Statistical",
+    "source": "pip",
+    "status": "ok",
+    "is_official": true,
+    "n": 198,
+    "seconds": 11.1
+  },
+  {
+    "method": "GaussianCopula",
+    "cohort": "UK",
+    "family": "Statistical",
+    "source": "pip",
+    "status": "ok",
+    "is_official": true,
+    "n": 207,
+    "seconds": 10.1
+  },
+  {
+    "method": "GaussianCopula",
+    "cohort": "UNT",
+    "family": "Statistical",
+    "source": "pip",
+    "status": "ok",
+    "is_official": true,
+    "n": 133,
+    "seconds": 10.4
+  },
+  {
+    "method": "GaussianCopula",
+    "cohort": "UPP",
+    "family": "Statistical",
+    "source": "pip",
+    "status": "ok",
+    "is_official": true,
+    "n": 234,
+    "seconds": 10.4
+  }
+]
