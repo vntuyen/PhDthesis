@@ -1,0 +1,25 @@
+Cohort,Modality,Group,Metric,mean,std,N_Methods
+TransNEO,Clinical,TabTreat,CAU_pp,4.4479,2.0797,
+TransNEO,Clinical,TabTreat,RRD_pp,10.1921,4.1386,
+TransNEO,Clinical,TabTreat,Recovery_Ratio,1.4948,0.24,
+TransNEO,Clinical,All-method mean,CAU_pp,0.981,3.3409,11.0
+TransNEO,Clinical,All-method mean,RRD_pp,1.9889,10.1533,11.0
+TransNEO,Clinical,All-method mean,Recovery_Ratio,1.1408,0.3786,11.0
+TransNEO,Multi-omics,TabTreat,CAU_pp,14.7305,3.2381,
+TransNEO,Multi-omics,TabTreat,RRD_pp,31.0294,4.058,
+TransNEO,Multi-omics,TabTreat,Recovery_Ratio,4.22,1.8837,
+TransNEO,Multi-omics,All-method mean,CAU_pp,5.5255,5.0571,11.0
+TransNEO,Multi-omics,All-method mean,RRD_pp,13.8311,10.2395,11.0
+TransNEO,Multi-omics,All-method mean,Recovery_Ratio,1.9455,1.0081,11.0
+ARTemis,Clinical,TabTreat,CAU_pp,7.5791,3.1279,
+ARTemis,Clinical,TabTreat,RRD_pp,18.9117,7.2262,
+ARTemis,Clinical,TabTreat,Recovery_Ratio,2.076,0.5405,
+ARTemis,Clinical,All-method mean,CAU_pp,2.4693,2.0233,11.0
+ARTemis,Clinical,All-method mean,RRD_pp,8.213,5.0274,11.0
+ARTemis,Clinical,All-method mean,Recovery_Ratio,1.4152,0.2673,11.0
+ARTemis,Multi-omics,TabTreat,CAU_pp,14.087,1.6757,
+ARTemis,Multi-omics,TabTreat,RRD_pp,34.242,4.7809,
+ARTemis,Multi-omics,TabTreat,Recovery_Ratio,3.8509,0.6735,
+ARTemis,Multi-omics,All-method mean,CAU_pp,4.8654,5.3398,11.0
+ARTemis,Multi-omics,All-method mean,RRD_pp,18.6074,15.6473,11.0
+ARTemis,Multi-omics,All-method mean,Recovery_Ratio,2.1414,1.0245,11.0

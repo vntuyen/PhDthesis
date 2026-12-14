@@ -1,0 +1,18 @@
+\begin{table*}[h]
+\centering
+\caption{Statistical validation of TabTreat per dataset: patient-level bootstrap 95\% confidence interval for CAU, one-sided permutation $p$-value, Benjamini--Hochberg (BH) adjusted $p$-value, E-value for unmeasured confounding (point estimate / confidence-interval bound), and inverse-propensity-weighted (IPW) CAU.}
+\label{tab:tabtreat_significance}
+\begin{tabular}{lccccc}
+\hline
+\textbf{Dataset} & \textbf{CAU (pp)} & \textbf{$p$} & \textbf{BH-adjusted} & \textbf{E-value} & \textbf{IPW CAU} \\
+ & \textbf{(95\% CI)} & \textbf{(one-sided)} & \textbf{$p$} & & \textbf{(pp)} \\
+\hline
+TransNEO clinical         & 4.45 ($-0.14$, 8.72) & 0.037 & 0.087 & 2.31 / 1.00 & 0.87 \\
+ARTemis clinical          & 7.58 (1.09, 13.96) & 0.015 & 0.049 & 3.41 / 1.46 & $-2.43$ \\
+TransNEO multi-omics      & 14.73 (8.65, 20.32) & $<$0.001 & 0.008 & 6.92 / 4.00 & 0.62 \\
+ARTemis multi-omics       & 14.09 (5.75, 23.03) & 0.002 & 0.013 & 6.98 / 3.24 & $-0.55$ \\
+NEO+ART (CV)              & 12.06 (7.67, 17.44) & $<$0.001 & 0.008 & 5.38 / 3.44 & $-0.16$ \\
+NEO$\rightarrow$ART (OOD) & 11.00 (2.37, 20.94) & 0.015 & 0.049 & 4.56 / 1.71 & 10.73 \\
+\hline
+\end{tabular}
+\end{table*}

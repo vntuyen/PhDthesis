@@ -1,0 +1,6 @@
+catboost==1.2.10
+ecos==2.0.14
+setuptools==84.0.0
+tabpfn==9.0.0
+torchvision==0.20.1
+xgboost==2.1.3
