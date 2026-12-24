@@ -1,0 +1,25 @@
+# Main environment of SynCARE: Stage 1 and 2, TabSurv, the 14 recommendation methods, the
+# evaluation and the report.  Tested with Python 3.10 and tabpfn 10.2.0 (the TabPFN v3.5
+# checkpoint needs tabpfn >= 9.2, which needs torch >= 2.5).
+#
+# Install:  bash setup_main_env.sh   (torch 2.8.0 built for CUDA 12.6 first, then this file with
+# torch held at that build, then check_tabpfn.py).  By hand: install that torch build first
+# (https://pytorch.org; torch >= 2.11 from PyPI is built for CUDA 13, without V100 kernels),
+# then  pip install -r requirements.txt.  Never install synthcity (requirements-generators.txt)
+# here: it pins torch < 2.3, and TabPFN then fails with "No module named 'torch.nn.attention'".
+#
+# Only the tables, figures and numbers from saved results (bash run_experiment.sh report)?
+#   numpy, pandas, scipy and matplotlib are enough (the tests: + pytest).
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+tabulate
+pyarrow
+torch
+tabpfn>=9.2
+xgboost
+lifelines
+scikit-survival
+econml

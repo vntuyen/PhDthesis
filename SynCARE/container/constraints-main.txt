@@ -1,0 +1,4 @@
+# Version pins of the main environment (pip constraints file).  Empty: the newest versions compatible with
+# requirements.txt.  container/pin_versions.sh fills it with every package's version in the image that produced the
+# published results.  Read by container/Dockerfile, setup_main_env.sh and macos/setup_mac.sh; local build tags such
+# as +cu126 are not pinned here (each script sets its own torch build).

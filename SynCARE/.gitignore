@@ -1,0 +1,41 @@
+# SynCARE: what stays out of the repository
+
+# Python environments, caches and external code (setup_main_env.sh, setup_gen_env.sh, macos/setup_mac.sh)
+.venv*/
+.cache*/
+external/
+__pycache__/
+.pytest_cache/
+*.pyc
+.DS_Store
+
+# the cohort files (available on request: input/README.md), their splits, and the TabPFN checkpoint (Prior Labs)
+input/*.csv
+!input/split_fingerprints.csv
+input/splits/
+tabpfn/
+*.safetensors
+*.ckpt
+
+# a run's outputs: only the published results are tracked, all of them aggregates (results/report/,
+# results/evaluation/ and the TabSurv run log).  Synthetic patients, fitted generators, per-patient
+# predictions and advice stay local: they are patient-level data derived from the cohorts.
+results/*
+!results/report/
+!results/evaluation/
+!results/tabsurv/
+results/tabsurv/*
+!results/tabsurv/tabsurv_runs.csv
+results_*/
+logs/
+
+# the container image (container/build_on_mac.sh) and unfinished copies of it
+container/*.sif
+container/*.sif.*
+container/*.tar
+*.sif.tmp
+**/.rsync-partial/
+
+# batch-job logs (job.o12345 ...)
+*.o[0-9]*
+*.e[0-9]*

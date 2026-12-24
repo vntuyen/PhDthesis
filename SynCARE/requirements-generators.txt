@@ -1,0 +1,8 @@
+# Environment of the 8 baseline generators (gen_baselines.py), separate from the main one:
+# synthcity 0.2.12 needs torch < 2.3, TabPFN v3.5 a newer torch.  Installed by
+# setup_gen_env.sh (which also clones the official CTAB-GAN+ code).  Tested with Python 3.10.
+synthcity==0.2.12
+sdv==2.2.0
+opacus==1.5.2      # newer opacus imports torch.nn.RMSNorm (torch >= 2.4): synthcity fails at import
+pyarrow<20         # pyarrow 20+ needs numpy 2; synthcity needs numpy < 2
+numpy<2

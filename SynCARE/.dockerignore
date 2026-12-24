@@ -1,0 +1,21 @@
+# only the code goes into the Docker build context (container/Dockerfile)
+input/
+results/
+results_*/
+tabpfn/
+logs/
+external/
+.venv*/
+.cache*/
+**/__pycache__/
+# the build's own outputs (several GB each): never sent back into the next build
+container/*.sif
+container/*.sif.tmp
+container/*.sha256
+container/*.tar
+**/.rsync-partial/
+*.parquet
+*.npz
+*.pt
+*.safetensors
+*.zip

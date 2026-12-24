@@ -1,0 +1,51 @@
+  DUKE           split 00: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  DUKE           split 01: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  DUKE           split 02: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  DUKE           split 03: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  DUKE           split 04: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  DUKE           split 05: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  DUKE           split 06: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  DUKE           split 07: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  DUKE           split 08: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  DUKE           split 09: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC       split 00: 50 policies; subtypes with a sparse arm: none
+  METABRIC       split 01: 50 policies; subtypes with a sparse arm: none
+  METABRIC       split 02: 50 policies; subtypes with a sparse arm: none
+  METABRIC       split 03: 50 policies; subtypes with a sparse arm: none
+  METABRIC       split 04: 50 policies; subtypes with a sparse arm: none
+  METABRIC       split 05: 50 policies; subtypes with a sparse arm: none
+  METABRIC       split 06: 50 policies; subtypes with a sparse arm: none
+  METABRIC       split 07: 50 policies; subtypes with a sparse arm: none
+  METABRIC       split 08: 50 policies; subtypes with a sparse arm: none
+  METABRIC       split 09: 50 policies; subtypes with a sparse arm: none
+  TCGA_BRCA      split 00: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  TCGA_BRCA      split 01: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  TCGA_BRCA      split 02: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  TCGA_BRCA      split 03: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  TCGA_BRCA      split 04: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  TCGA_BRCA      split 05: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  TCGA_BRCA      split 06: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  TCGA_BRCA      split 07: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  TCGA_BRCA      split 08: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  TCGA_BRCA      split 09: 50 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc5   split 00: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc5   split 01: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc5   split 02: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc5   split 03: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc5   split 04: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc5   split 05: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc5   split 06: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc5   split 07: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc5   split 08: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc5   split 09: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc10  split 00: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc10  split 01: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc10  split 02: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc10  split 03: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc10  split 04: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc10  split 05: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc10  split 06: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc10  split 07: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc10  split 08: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+  METABRIC_sc10  split 09: 16 policies; subtypes with a sparse arm: ['HER2+', 'HR+/HER2-', 'TNBC']
+evaluate: 7280 rows -> results/evaluation/ (124s); hypotheses: CONFIRMED: H1 and H2 both significant with positive differences

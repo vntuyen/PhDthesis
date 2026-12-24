@@ -1,0 +1,34 @@
+# SynCARE results (report.py)
+
+| file | what it is |
+|---|---|
+| syncare_fidelity_tests.csv | Stage 1: each generator and ablation against SynCARE per fidelity metric (difference > 0: SynCARE closer; Wilcoxon over cohort x split units, Holm within each family) |
+| syncare_fig_fidelity.csv | Stage 1: fidelity metrics per generator |
+| syncare_fig_fidelity.pdf | Stage 1: fidelity metrics per generator |
+| syncare_fig_fidelity.png | Stage 1: fidelity metrics per generator |
+| syncare_fig_hypotheses.csv | H1 and H2: paired differences per cohort x split unit |
+| syncare_fig_hypotheses.pdf | H1 and H2: paired differences per cohort x split unit |
+| syncare_fig_hypotheses.png | H1 and H2: paired differences per cohort x split unit |
+| syncare_fig_km.csv | Kaplan-Meier curves of matched and unmatched patients, SynCARE vs TabSurv |
+| syncare_fig_km.pdf | Kaplan-Meier curves of matched and unmatched patients, SynCARE vs TabSurv |
+| syncare_fig_km.png | Kaplan-Meier curves of matched and unmatched patients, SynCARE vs TabSurv |
+| syncare_fig_margin.csv | Decision margin: share advised, RMST difference and gain, SynCARE vs TabSurv |
+| syncare_fig_margin.pdf | Decision margin: share advised, RMST difference and gain, SynCARE vs TabSurv |
+| syncare_fig_margin.png | Decision margin: share advised, RMST difference and gain, SynCARE vs TabSurv |
+| syncare_fig_rec.csv | Stage 2: RMST difference against gain over random advice, every recommender |
+| syncare_fig_rec.pdf | Stage 2: RMST difference against gain over random advice, every recommender |
+| syncare_fig_rec.png | Stage 2: RMST difference against gain over random advice, every recommender |
+| syncare_numbers.csv | every number quoted in the text (key, value) |
+| syncare_reuse.csv | Stage 2, scenario A: synthetic rows added to the sparse arms and rows repeated, per generator (TabSurv run log) |
+| syncare_summary.md | the results in brief, and a check of the claims of the text |
+| syncare_summary_A.csv | Stage 2, scenario A: every recommender's means over the subtype cohorts (all, and those with a sparse arm) |
+| syncare_summary_B.csv | Stage 2, scenario B: every recommender's means over the subtype cohorts |
+| syncare_table_ablation.csv | Ablations of SynCARE (subtypes with a sparse arm, scenario A). Columns: drmst and excess in % of tau, share in % of patients advised; drmst_diff and excess_diff: the variant minus SynCARE over cohort x split units; *_p_holm: two-sided Wilcoxon, Holm within the ablations. Each variant changes one component of SynCARE. |
+| syncare_table_cohorts.csv | Cohorts: patients, treated patients and events per receptor subtype; training and test splits; how often an arm was sparse. Columns: n and treated, the cohort's patients and treated patients; n_train, n_test, their treated patients and the test split's treated patients with an event, means over the splits; sparse_splits of splits: splits in which the subtype's smaller arm held fewer than 15 real training patients. |
+| syncare_table_fidelity.csv | Stage 1: SynCARE vs the 8 baseline generators within the receptor subtypes, ablations A1-A3, the real held-out reference. Columns: distances of the synthetic patients from the real training split within the receptor subtypes, lower is better (means over cohort x split x subtype cells; prop_tv, the subtype mix, over cohort x split); *_failed_cells: cells the generator left empty; mean_rank: over the six metrics, among SynCARE and the generators. The tests against SynCARE (two-sided Wilcoxon over cohort x split units, Holm within the generators or the ablations) are in syncare_fidelity_tests.csv. |
+| syncare_table_hypotheses.csv | The hypotheses H1 and H2 in scenarios A and B: Wilcoxon over units, Holm, Nadeau-Bengio intervals per cohort. Rows: H1, SynCARE (a) minus TabSurv on the real split with its own rule (b), RMST difference; H2, SynCARE minus TabSurv on the real split with the same 2% margin, gain over random advice; in % of tau. Columns: units, cohort x split, each the mean paired difference over its subtypes with a sparse arm; mean and median over the units; units_pos, units_neg: units with a positive or negative difference; p: two-sided Wilcoxon signed-rank over the units; p_holm: Holm over H1 and H2 within each scenario; cohorts_pos of cohorts: subtypes with a sparse arm (cohort x subtype) whose mean difference over the splits is positive; nadeau_bengio: per cohort, the mean difference, its 95% interval and p, corrected for the patients that repeated splits share. |
+| syncare_table_rec.csv | Stage 2, scenario A: every recommender's RMST difference, gain over random advice and share advised (all subtype cohorts and those with a sparse arm). Columns: means over the subtype cohorts of the means over the splits, over all nine cohorts or (_sparse) the six with a sparse arm, in DUKE and TCGA-BRCA; drmst: RMST difference, matched minus unmatched patients, and excess: gain over random advice to as many patients, both in % of tau; share: % of patients advised; cohorts_pos: cohorts with a positive RMST difference; sig_drmst, sig_excess: SynCARE significantly higher (two-sided Wilcoxon over cohort x split units of the sparse cohorts, Holm within the family: the generators, the methods, the other rules). |
+| syncare_table_rec_cohorts.csv | Stage 2, scenario A: SynCARE, TabSurv and Treat none per cohort and subtype. Columns, means over the splits for SynCARE (syncare\|gt2), TabSurv on the real split (real\|gt0) and Treat none (none\|const): drmst and excess in % of tau, share in % of patients advised; sparse: the subtype had a sparse arm in some split (without one, the targeted context is the real split, so SynCARE and TabSurv differ only by the margin). |
+| syncare_table_scarcity.csv | Scenario B: METABRIC with 5 or 10 treated patients per training subtype. Columns, per cohort (the same test splits as METABRIC): means over the three subtypes of the means over the splits, drmst and excess in % of tau, share in % of patients advised. Rows: real, TabSurv on the scarce training split; full, TabSurv on the whole training split (before the treated patients were removed). |
+
+Recommenders (policy; a and b in the hypotheses) are coded context|rule. Context: syncare, SynCARE's targeted context; real, the real training split; full, the whole training split (scenario B, before the treated patients were removed); gen:X, the same targeted context filled by baseline generator X; modeR, modeF, one, every and resample, the ablations; method:X, method X of the 14; none and all, Treat none and Treat all. Rule: gtK, advice when the predicted gain in RMST exceeds K% of tau (gt2, SynCARE's margin; gt0, a predicted benefit); own, the method's own rule (its predicted benefit > 0); const, the same advice for every patient. The label column names each recommender as the text does.
