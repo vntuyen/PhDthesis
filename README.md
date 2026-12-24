@@ -1,4 +1,4 @@
-# PhDthesis
+# Thesis: Personalised Breast Cancer Prognosis and Treatment Recommendation with In-Context Learning
 
 Code for the PhD thesis *Personalised Breast Cancer Prognosis and Treatment Recommendation with In-Context Learning* by Tuyen Ngoc Vu (Adelaide University).
 
